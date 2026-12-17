@@ -8,7 +8,5 @@ namespace RevisionFinDeSession.Models
         public int Id { get; set; }
         [DisplayName("Name")]
         public string Name { get; set; }
-        [ValidateNever]
-        public List<MyTask> MyTasks { get; set; } = new List<MyTask>();
     }
 }
